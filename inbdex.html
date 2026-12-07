@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анимация машины</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background-color: #ffffff; 
+      overflow: hidden;
+    }
+
+    .car {
+      position: absolute;
+      left: 100px;
+      bottom: 200px;
+      width: 220px;
+      height: 115px;
+      animation: move 3s forwards linear;
+    }
+
+    .cabin {
+      position: absolute;
+      left: 50px;
+      top: 0;
+      width: 110px;
+      height: 55px;
+      background-color: #3498db;
+      border-radius: 10px 10px 0 0;
+    }
+
+    .body-box {
+      position: absolute;
+      left: 0;
+      top: 55px;
+      width: 220px;
+      height: 60px;
+      background-color: #2e7d32;
+      border-radius: 8px;
+    }
+
+    .headlight {
+      position: absolute;
+      right: 5px;
+      top: 70px;
+      width: 18px;
+      height: 18px;
+      background-color: gold;
+      border-radius: 50%;
+    }
+
+    .wheel {
+      position: absolute;
+      bottom: -15px;
+      width: 36px;
+      height: 36px;
+      background-color: #111;
+      border-radius: 50%;
+    }
+
+    .wheel.back {
+      left: 25px;
+    }
+
+    .wheel.front {
+      right: 30px;
+    }
+
+    @keyframes move {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(1300px);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="car">
+    <div class="cabin"></div>
+    <div class="body-box"></div>
+    <div class="headlight"></div>
+    <div class="wheel back"></div>
+    <div class="wheel front"></div>
+  </div>
+
+</body>
+</html>
